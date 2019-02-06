@@ -1,7 +1,6 @@
 # Cluster-API Azure Roadmap
 
-## V1Alpha1
-### WIP
+## V1Alpha1 - WIP
 * HA ETCD Cluster
 * HA Control Plane
 
